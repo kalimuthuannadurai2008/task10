@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Timeline</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    padding:40px 20px;
+}
+
+.timeline{
+    position:relative;
+    max-width:800px;
+    margin:auto;
+}
+
+.timeline::before{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:0;
+    width:4px;
+    height:100%;
+    background:#3498db;
+    transform:translateX(-50%);
+}
+
+.timeline-item{
+    position:relative;
+    width:50%;
+    padding:20px 40px;
+}
+
+.timeline-item::before{
+    content:"";
+    position:absolute;
+    top:30px;
+    width:18px;
+    height:18px;
+    background:#3498db;
+    border-radius:50%;
+    border:3px solid #fff;
+    box-shadow:0 0 5px rgba(0,0,0,0.3);
+}
+
+.left{
+    left:0;
+    text-align:right;
+}
+
+.left::before{
+    right:-11px;
+}
+
+.right{
+    left:50%;
+}
+
+.right::before{
+    left:-11px;
+}
+
+.content{
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.content:hover{
+    transform:translateY(-5px);
+}
+
+.content h3{
+    color:#3498db;
+    margin-bottom:10px;
+}
+
+.content p{
+    color:#555;
+}
+
+@media(max-width:768px){
+
+.timeline::before{
+    left:20px;
+}
+
+.timeline-item{
+    width:100%;
+    padding-left:60px;
+    padding-right:20px;
+}
+
+.left,
+.right{
+    left:0;
+    text-align:left;
+}
+
+.left::before,
+.right::before{
+    left:11px;
+}
+}
+</style>
+</head>
+<body>
+
+<div class="timeline">
+
+    <div class="timeline-item left">
+        <div class="content">
+            <h3>2022</h3>
+            <p>Started learning Web Development.</p>
+        </div>
+    </div>
+
+    <div class="timeline-item right">
+        <div class="content">
+            <h3>2023</h3>
+            <p>Built my first portfolio website.</p>
+        </div>
+    </div>
+
+    <div class="timeline-item left">
+        <div class="content">
+            <h3>2024</h3>
+            <p>Learned Full Stack Development.</p>
+        </div>
+    </div>
+
+    <div class="timeline-item right">
+        <div class="content">
+            <h3>2025</h3>
+            <p>Started working on real-world projects.</p>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
